@@ -2,7 +2,7 @@
 name = "uploader-api"
 version = "0.1.0"
 description = "Add your description here"
-readme = "README.md"
+readme = {text = "Local CSV imports through S3 into PostgreSQL. See the repository docs folder for setup and API guides.", content-type = "text/markdown"}
 authors = [
     { name = "paranietharan", email = "142080100+paranietharan@users.noreply.github.com" }
 ]
